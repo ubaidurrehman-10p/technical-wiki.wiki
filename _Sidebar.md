@@ -1,2 +1,2 @@
 1. [Home]()
-1. [Projects](Projects)
+2. [Projects](Projects)
