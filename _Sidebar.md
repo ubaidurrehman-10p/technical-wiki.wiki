@@ -1,1 +1,1 @@
-1. [Home](/home)
+1. [Home](technical-wiki/wiki)
